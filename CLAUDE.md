@@ -10,7 +10,7 @@ Read this first in every session. It records what has been built here, how to re
 
 ## What exists in this repo
 - `.devcontainer/` + README section: GitHub Codespaces setup that clones, builds and starts **FreeLLMAPI** (port 3001). Created, merged to `main`; the Codespace itself hung on "Setting up your codespace" on the phone browser, so the owner switched to Termux.
-- `.claude/skills/`: 53 skills, mapped in `SKILLS.md`.
+- `.claude/skills/`: 54 skills, mapped in `SKILLS.md`.
 - `LICENSE`, `README.md`: pre-existing. (`TError404.py`, an obfuscated script inherited from the fork, was removed on 16 Nov 2026 at the owner's request.)
 
 ## Phone setup that works (Termux, from F-Droid)
@@ -19,7 +19,7 @@ Read this first in every session. It records what has been built here, how to re
 - **ChatBox** (Android app): custom provider "OpenAI API Compatible", host `http://localhost:3001` (or `:20128`), path `/v1/chat/completions`, models `auto` or `auto/best-chat`, "Improve Network Compatibility" ON. ChatBox's built-in Gemini provider also works with the owner's own key. Copilot "Youtube Manager" holds the Shorts-writer prompt.
 - ChatBox cannot make videos. Videos are made in a Claude session.
 
-## Skills (53, all in `.claude/skills/`)
+## Skills (54, all in `.claude/skills/`)
 The map is **`SKILLS.md`** at the repo root: purpose, needs, mode and upstream source for every skill. Read it before choosing or adding a skill, and update it when one is added.
 - Skills are never removed to save space (owner's rule); organise instead. Folder size does not slow Claude; only descriptions do, so keep descriptions short.
 - 14 skills are **manual-only** (`disable-model-invocation: true`, run with `/name`) because they need a paid key or an app that is not set up: the 12 OpenSEO skills, `voicestudio`, `vox-director`. Delete that line from a skill's `SKILL.md` to make it automatic again.

@@ -1,6 +1,6 @@
 # Skills catalog
 
-All 53 skills live in `.claude/skills/<name>/` (the only place Claude Code loads them from). This page is the map: what each one is for, what it needs, and where it came from. Update it whenever a skill is added.
+All 54 skills live in `.claude/skills/<name>/` (the only place Claude Code loads them from). This page is the map: what each one is for, what it needs, and where it came from. Update it whenever a skill is added.
 
 **Mode.** *auto* means Claude picks the skill by itself when a request fits. *manual* means the skill is switched to `/name` only (`disable-model-invocation: true` in its `SKILL.md`), because it needs a paid key or an app that is not set up here; this keeps it out of every session's context and stops it firing by accident. To turn one back to auto, delete that one line from its `SKILL.md`.
 
@@ -37,6 +37,7 @@ All 53 skills live in `.claude/skills/<name>/` (the only place Claude Code loads
 | superpowers (15): using-superpowers, brainstorming, writing-plans, executing-plans, subagent-driven-development, dispatching-parallel-agents, systematic-debugging, test-driven-development, verification-before-completion, requesting-code-review, receiving-code-review, using-git-worktrees, finishing-a-development-branch, writing-skills, diagnosing-superpowers | a full coding workflow; `using-superpowers` is strict and makes Claude check skills before every reply | auto | obra/superpowers (MIT) |
 | find-skills | find and install more skills | auto | vercel-labs/skills (MIT) |
 | humanizer | rewrite AI-sounding text so it reads human | auto | blader/humanizer (MIT) |
+| karpathy-guidelines | 4 coding rules: think first, keep it simple, change only what is needed, verify | auto | forrestchang/andrej-karpathy-skills, cloned from multica-ai fork (MIT, stated in SKILL.md) |
 
 ## SEO (12, all need the paid OpenSEO connector; mode: manual)
 ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report. Upstream: every-app/open-seo (MIT).
