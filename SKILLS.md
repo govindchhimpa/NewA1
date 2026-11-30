@@ -1,6 +1,6 @@
 # Skills catalog
 
-All 54 skills live in `.claude/skills/<name>/` (the only place Claude Code loads them from). This page is the map: what each one is for, what it needs, and where it came from. Update it whenever a skill is added.
+All 55 skills live in `.claude/skills/<name>/` (the only place Claude Code loads them from). This page is the map: what each one is for, what it needs, and where it came from. Update it whenever a skill is added.
 
 **Mode.** *auto* means Claude picks the skill by itself when a request fits. *manual* means the skill is switched to `/name` only (`disable-model-invocation: true` in its `SKILL.md`), because it needs a paid key or an app that is not set up here; this keeps it out of every session's context and stops it firing by accident. To turn one back to auto, delete that one line from its `SKILL.md`.
 
@@ -16,6 +16,7 @@ All 54 skills live in `.claude/skills/<name>/` (the only place Claude Code loads
 | manim-composer, manimce-best-practices | plan and build explainer animations (Manim) | Python | auto | via OpenMontage (AGPL-3.0 repo) |
 | ffmpeg, video-edit | convert, trim, join, resize video and audio | ffmpeg | auto | via OpenMontage (AGPL-3.0 repo) |
 | watch | "watch" a video: frames plus transcript | yt-dlp, ffmpeg | auto | bradautomates/claude-video (MIT) |
+| obscura | Rust headless browser: pages, screenshots, PDF, optional stealth | **obscura binary** (build ~70 MB) | manual | h4ckf0r0day/obscura (Apache-2.0) |
 | voicestudio | local speech and dubbing through the VoiceStudio app | the app running | manual | debpalash/VoiceStudio (AGPL-3.0) |
 
 ## Design, slides and diagrams
