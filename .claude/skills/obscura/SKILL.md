@@ -1,12 +1,11 @@
 ---
 name: obscura
 description: Lightweight Rust headless browser (Obscura): fetch pages, screenshots, PDF, CDP/MCP automation, optional stealth mode. Needs the obscura binary built or downloaded first.
-disable-model-invocation: true
 ---
 
 # Obscura
 
-> Manual-only in this repo (run with `/obscura`). Setup: the `obscura` program is not installed; build it from github.com/h4ckf0r0day/obscura or download a release first. Use stealth mode only on sites that allow automated access.
+> Setup: the `obscura` program is not installed; build it from github.com/h4ckf0r0day/obscura or download a release first. Use stealth mode only on sites that allow automated access.
 >
 > Original description: Operate and validate Obscura for JavaScript page loading, stealth browsing, anti-fingerprinting, tracker blocking, screenshots and visual comparison, CDP automation with Puppeteer or Playwright, screencasting, PDF export, MCP browser interaction, and web extraction. Use when running Obscura against deterministic fixtures or real sites, diagnosing rendering, geometry, resource, identity, or transport failures, or choosing the correct CLI, CDP, MCP, rendering, or stealth workflow.
 

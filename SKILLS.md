@@ -2,7 +2,7 @@
 
 All 55 skills live in `.claude/skills/<name>/` (the only place Claude Code loads them from). This page is the map: what each one is for, what it needs, and where it came from. Update it whenever a skill is added.
 
-**Mode.** *auto* means Claude picks the skill by itself when a request fits. *manual* means the skill is switched to `/name` only (`disable-model-invocation: true` in its `SKILL.md`), because it needs a paid key or an app that is not set up here; this keeps it out of every session's context and stops it firing by accident. To turn one back to auto, delete that one line from its `SKILL.md`.
+**Mode.** Every skill is *auto*: Claude picks it by itself when a request fits (owner's rule; no skill is set to manual). Some need a paid key or an app that is not set up here, shown in the Needs column; when such a skill fires without it, Claude says so and offers another way.
 
 ## Making videos and pictures
 | Skill | What it does | Needs | Mode | Upstream (licence) |
@@ -11,13 +11,13 @@ All 55 skills live in `.claude/skills/<name>/` (the only place Claude Code loads
 | claude-drawing-skill | draws pictures in code, 83 styles | Python packages | auto | cloveric/claude-drawing-skill (MIT) |
 | bang-motion | browser motion graphics rendered to MP4 | Node | auto | bangtutorial/bang-motion (MIT) |
 | huashu-art-motion | animation styles and explainer films (Chinese) | ffmpeg, Node | auto | alchaincyf/huashu-art-motion (MIT) |
-| vox-director | paper-collage explainer videos | **paid Atlas Cloud key** | manual | Alisa0808/vox-director (MIT) |
+| vox-director | paper-collage explainer videos | **paid Atlas Cloud key** | auto | Alisa0808/vox-director (MIT) |
 | remotion-best-practices | videos in React (Remotion) | Node | auto | via OpenMontage (AGPL-3.0 repo) |
 | manim-composer, manimce-best-practices | plan and build explainer animations (Manim) | Python | auto | via OpenMontage (AGPL-3.0 repo) |
 | ffmpeg, video-edit | convert, trim, join, resize video and audio | ffmpeg | auto | via OpenMontage (AGPL-3.0 repo) |
 | watch | "watch" a video: frames plus transcript | yt-dlp, ffmpeg | auto | bradautomates/claude-video (MIT) |
-| obscura | Rust headless browser: pages, screenshots, PDF, optional stealth | **obscura binary** (build ~70 MB) | manual | h4ckf0r0day/obscura (Apache-2.0) |
-| voicestudio | local speech and dubbing through the VoiceStudio app | the app running | manual | debpalash/VoiceStudio (AGPL-3.0) |
+| obscura | Rust headless browser: pages, screenshots, PDF, optional stealth | **obscura binary** (build ~70 MB) | auto | h4ckf0r0day/obscura (Apache-2.0) |
+| voicestudio | local speech and dubbing through the VoiceStudio app | the app running | auto | debpalash/VoiceStudio (AGPL-3.0) |
 
 ## Design, slides and diagrams
 | Skill | What it does | Mode | Upstream (licence) |
@@ -40,7 +40,7 @@ All 55 skills live in `.claude/skills/<name>/` (the only place Claude Code loads
 | humanizer | rewrite AI-sounding text so it reads human | auto | blader/humanizer (MIT) |
 | karpathy-guidelines | 4 coding rules: think first, keep it simple, change only what is needed, verify | auto | forrestchang/andrej-karpathy-skills, cloned from multica-ai fork (MIT, stated in SKILL.md) |
 
-## SEO (12, all need the paid OpenSEO connector; mode: manual)
+## SEO (12, all need the paid OpenSEO connector; mode: auto)
 ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report. Upstream: every-app/open-seo (MIT).
 
 ## Agents (5, in `.claude/agents/`)

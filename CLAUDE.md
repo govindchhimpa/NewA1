@@ -23,7 +23,7 @@ Read this first in every session. It records what has been built here, how to re
 ## Skills (55, all in `.claude/skills/`)
 The map is **`SKILLS.md`** at the repo root: purpose, needs, mode and upstream source for every skill. Read it before choosing or adding a skill, and update it when one is added.
 - Skills are never removed to save space (owner's rule); organise instead. Folder size does not slow Claude; only descriptions do, so keep descriptions short.
-- 15 skills are **manual-only** (`disable-model-invocation: true`, run with `/name`) because they need a paid key or an app that is not set up: the 12 OpenSEO skills, `voicestudio`, `vox-director`, `obscura`. Delete that line from a skill's `SKILL.md` to make it automatic again.
+- **All skills are auto** (owner's rule, 30 Nov 2026: "manual nahi hoga mujse, auto hi rakho"). Never add `disable-model-invocation: true`. Skills that need a paid key or an app that is not set up (the 12 OpenSEO skills, `voicestudio`, `vox-director`, `obscura`) are auto too: when one fires without its key or app, say so in one line and offer another way.
 - `claude-drawing-skill` has a short description; its original 31,000-character one is kept in its body under "Full style list".
 - `ppt-master` (about 79 MB) and `huashu-art-motion` (about 34 MB) are the heavy ones.
 - Not installed on purpose: claude-mem (needs a background worker and hooks). Plugin hooks from any repo are never installed, only SKILL.md folders and their LICENSE files.
