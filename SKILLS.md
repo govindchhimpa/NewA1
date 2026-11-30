@@ -42,6 +42,16 @@ All 54 skills live in `.claude/skills/<name>/` (the only place Claude Code loads
 ## SEO (12, all need the paid OpenSEO connector; mode: manual)
 ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report. Upstream: every-app/open-seo (MIT).
 
+## Agents (5, in `.claude/agents/`)
+Subagents, not skills: Claude can hand a task to one of them. Each one's description loads in every session, so only these 5 were taken from the roughly 300 in msitarzewski/agency-agents (MIT, licence copied as `LICENSE-agency-agents`). Their `name:` was changed to a lowercase slug; the rest is as upstream.
+| Agent | What it does |
+|---|---|
+| video-optimization-specialist | YouTube algorithm, retention, titles, chapters, thumbnail ideas |
+| short-video-editing-coach | Shorts editing (CapCut, Premiere, DaVinci) |
+| content-creator | content calendars and copy across platforms |
+| tiktok-strategist | short-video trends and hooks |
+| social-media-strategist | cross-platform posting plans |
+
 ## Notes
 - Folder size does not slow Claude down. Only each skill's short `description` is read every session, so descriptions are kept short. The original, very long description of `claude-drawing-skill` is kept inside its `SKILL.md` under "Full style list".
 - Left out on purpose when copying: demo videos, showcase media and `examples/` folders (to keep the repo smaller), and every plugin hook.
