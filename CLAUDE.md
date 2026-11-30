@@ -11,6 +11,7 @@ Read this first in every session. It records what has been built here, how to re
 ## What exists in this repo
 - `.devcontainer/` + README section: GitHub Codespaces setup that clones, builds and starts **FreeLLMAPI** (port 3001). Created, merged to `main`; the Codespace itself hung on "Setting up your codespace" on the phone browser, so the owner switched to Termux.
 - `.claude/skills/`: 54 skills, mapped in `SKILLS.md`.
+- `.claude/agents/`: 5 YouTube/social subagents from msitarzewski/agency-agents (listed in `SKILLS.md`). Add agents sparingly: every agent's description loads each session.
 - `LICENSE`, `README.md`: pre-existing. (`TError404.py`, an obfuscated script inherited from the fork, was removed on 16 Nov 2026 at the owner's request.)
 
 ## Phone setup that works (Termux, from F-Droid)
